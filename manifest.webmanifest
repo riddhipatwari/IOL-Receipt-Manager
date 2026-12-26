@@ -1,0 +1,14 @@
+{
+  "name": "IOL – Receipt Manager",
+  "short_name": "IOL Receipts",
+  "description": "Create and manage Iced Out Lab customer receipts.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fff6fa",
+  "theme_color": "#fce8f0",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
